@@ -1540,6 +1540,18 @@
       "alcance": "vista_mx",
       "motivo": "senal_pendiente",
       "fecha": "2026-11-27"
+    },
+    {
+      "id": "VIAElCanaldeCelaya.mx",
+      "alcance": "vista_mx",
+      "motivo": "senal_pendiente",
+      "fecha": "2026-11-28"
+    },
+    {
+      "id": "TVPObregon.mx@SD",
+      "alcance": "vista_mx",
+      "motivo": "senal_pendiente",
+      "fecha": "2026-11-28"
     }
   ]
 }
