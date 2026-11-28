@@ -25,6 +25,14 @@
     "LaPuraCremaTelevision.ve@SD": {
       "e": "verificado",
       "r": "reproduce"
+    },
+    "CanalInstitucional.co@SD": {
+      "e": "verificado",
+      "r": "reproduce"
+    },
+    "EcuadorTV.ec@SD": {
+      "e": "verificado",
+      "r": "reproduce"
     }
   },
   "alternativas_verificadas": [
@@ -41,6 +49,16 @@
     {
       "id": "LaPuraCremaTelevision.ve@SD",
       "url": "https://streaming5.globalhostla.com/rtplive/lapuracrema/playlist.m3u8",
+      "estado": "verificado"
+    },
+    {
+      "id": "CanalInstitucional.co@SD",
+      "url": "https://streaming.rtvc.gov.co/TV_CanalInstitucional_live/smil:live.smil/playlist.m3u8",
+      "estado": "verificado"
+    },
+    {
+      "id": "EcuadorTV.ec@SD",
+      "url": "https://video-eu1.streamerr.co/hls/s64029a8fdf/live.m3u8",
       "estado": "verificado"
     }
   ],
