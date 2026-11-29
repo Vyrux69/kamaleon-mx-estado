@@ -1232,6 +1232,26 @@
         "resultado": "returncode=0"
       },
       "nota": "External decode and channel logo visually checked. Roku playback and long-term stability unverified."
+    },
+    {
+      "id": "RadioyTelevisiondeGuerrero.mx",
+      "nombre": "Radio y Televisión de Guerrero (RTG)",
+      "url": "https://5e50264bd6766.streamlock.net:443/radtvguerrero/videoradtvguerrero/playlist.m3u8",
+      "grupo": "Regionales",
+      "estado": "verificado",
+      "procedencia": "EXACT",
+      "evidencia": "Official broadcaster page configures this exact HLS in its embedded player.",
+      "fuentes": [
+        "https://rtg.com.mx/television-en-vivo/"
+      ],
+      "roku_tested": false,
+      "prueba_externa": {
+        "metodo": "ffmpeg media decode",
+        "segundos": 8,
+        "user_agent": "default ffmpeg",
+        "resultado": "returncode=0; video and audio frames inspected"
+      },
+      "nota": "External decode only. Roku playback and long-term stability unverified."
     }
   ],
   "canales_ocultos": [
