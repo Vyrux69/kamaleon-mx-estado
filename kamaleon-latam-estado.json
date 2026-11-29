@@ -94,6 +94,74 @@
         "https://cloudvideo.servers10.com/public/8026",
         "https://cloudvideo.servers10.com:2020/VideoPlayer/8026/playerInfo"
       ]
+    },
+    {
+      "id": "ElFolklorico.ar",
+      "nombre": "El Folklórico TV",
+      "url": "https://stream.t5satelital.blog/hls/elfolkloricoweb.m3u8",
+      "grupo": "Música",
+      "logo": "",
+      "estado": "verificado",
+      "pais": "ar",
+      "procedencia": "EXACT",
+      "evidencia": "Official broadcaster page configures this exact HLS in its page player. Folk music concert and brand inspected.",
+      "fuentes": [
+        "https://elfolklorico.com/"
+      ],
+      "roku_tested": false,
+      "prueba_externa": {
+        "metodo": "ffmpeg media decode",
+        "segundos": 6,
+        "user_agent": "Mozilla/5.0",
+        "resultado": "returncode=0; video and audio frames inspected"
+      },
+      "nota": "External decode only. Roku playback and long-term stability unverified."
+    },
+    {
+      "id": "RetroPlus.cl",
+      "nombre": "Retro Plus TV",
+      "url": "https://video06.logicahost.com.br/aretroplustv01/aretroplustv01/playlist.m3u8",
+      "grupo": "Música",
+      "logo": "",
+      "estado": "verificado",
+      "pais": "cl",
+      "procedencia": "EXACT",
+      "evidencia": "Official broadcaster page embeds a player that declares this exact HLS. Retro music videos and Retro Plus brand inspected.",
+      "fuentes": [
+        "https://retroplustv.com/",
+        "https://player.logicahost.com.br/player.php?player=2466"
+      ],
+      "roku_tested": false,
+      "prueba_externa": {
+        "metodo": "ffmpeg media decode",
+        "segundos": 6,
+        "user_agent": "Mozilla/5.0",
+        "resultado": "returncode=0; video and audio frames inspected"
+      },
+      "nota": "External decode only. Roku playback and long-term stability unverified."
+    },
+    {
+      "id": "MundoDeLaMusicaTV.cl",
+      "nombre": "Mundo de la Música TV",
+      "url": "https://tv.arkeo.cl:1936/mundodelamusica/mundodelamusica/playlist.m3u8",
+      "grupo": "Música",
+      "logo": "",
+      "estado": "verificado",
+      "pais": "cl",
+      "procedencia": "EXACT",
+      "evidencia": "Official broadcaster page embeds a player that declares this exact HLS. Brand inspected. Programming is mixed: music channel that also airs films.",
+      "fuentes": [
+        "https://mundodelamusicachile.cl/",
+        "https://tv.arkeo.cl/VideoPlayer/mundodelamusica"
+      ],
+      "roku_tested": false,
+      "prueba_externa": {
+        "metodo": "ffmpeg media decode",
+        "segundos": 6,
+        "user_agent": "Mozilla/5.0",
+        "resultado": "returncode=0; video and audio frames inspected"
+      },
+      "nota": "External decode only. Roku playback and long-term stability unverified. Mixed programming."
     }
   ],
   "canales_ocultos": [],
