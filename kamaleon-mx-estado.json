@@ -415,8 +415,8 @@
       "r": "sin_probar"
     },
     "NueveTV.mx@SD": {
-      "e": "origen_no_verificable",
-      "r": "sin_probar"
+      "e": "verificado",
+      "r": "reproduce"
     },
     "Panico.mx@SD": {
       "e": "paga_o_dudoso",
@@ -695,7 +695,7 @@
       "r": "reproduce"
     },
     "XHGVTDT.mx@SD": {
-      "e": "pendiente",
+      "e": "verificado",
       "r": "reproduce"
     },
     "XHIJTDT.mx@SD": {
