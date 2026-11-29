@@ -33,6 +33,10 @@
     "EcuadorTV.ec@SD": {
       "e": "verificado",
       "r": "reproduce"
+    },
+    "Digital15.do@SD": {
+      "e": "verificado",
+      "r": "reproduce"
     }
   },
   "alternativas_verificadas": [
