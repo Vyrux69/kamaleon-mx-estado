@@ -115,8 +115,8 @@
       "r": "no_reprodujo"
     },
     "Canal13Chiapas.mx@SD": {
-      "e": "sin_reproduccion",
-      "r": "no_reprodujo"
+      "e": "verificado",
+      "r": "reproduce"
     },
     "Canal13Guadalajara.mx@SD": {
       "e": "sin_reproduccion",
