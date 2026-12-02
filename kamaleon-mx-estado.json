@@ -1572,6 +1572,48 @@
       "alcance": "vista_mx",
       "motivo": "senal_pendiente",
       "fecha": "2026-11-28"
+    },
+    {
+      "id": "Canal5.mx@SD",
+      "alcance": "vista_mx",
+      "motivo": "senal_pendiente",
+      "fecha": "2026-12-02"
+    },
+    {
+      "id": "MariaVision.mx@SD",
+      "alcance": "vista_mx",
+      "motivo": "senal_pendiente",
+      "fecha": "2026-12-02"
+    },
+    {
+      "id": "Radiotele.mx@SD",
+      "alcance": "vista_mx",
+      "motivo": "senal_pendiente",
+      "fecha": "2026-12-02"
+    },
+    {
+      "id": "SuperChannel12.mx@SD",
+      "alcance": "vista_mx",
+      "motivo": "senal_pendiente",
+      "fecha": "2026-12-02"
+    },
+    {
+      "id": "TeleSaltillo.mx@SD",
+      "alcance": "vista_mx",
+      "motivo": "senal_pendiente",
+      "fecha": "2026-12-02"
+    },
+    {
+      "id": "TVIndependencia.mx@SD",
+      "alcance": "vista_mx",
+      "motivo": "senal_pendiente",
+      "fecha": "2026-12-02"
+    },
+    {
+      "id": "Tooncast.us@Panregional",
+      "alcance": "vista_mx",
+      "motivo": "senal_pendiente",
+      "fecha": "2026-12-02"
     }
   ],
   "revision_1dic": {
