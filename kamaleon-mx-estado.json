@@ -1614,6 +1614,12 @@
       "alcance": "vista_mx",
       "motivo": "senal_pendiente",
       "fecha": "2026-12-02"
+    },
+    {
+      "id": "HGTVLatinAmerica.us@Panregional",
+      "alcance": "vista_mx",
+      "motivo": "senal_pendiente",
+      "fecha": "2026-12-04"
     }
   ],
   "revision_1dic": {
