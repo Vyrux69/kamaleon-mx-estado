@@ -185,6 +185,28 @@
         "resultado": "returncode=0; video and audio frames inspected"
       },
       "nota": "External decode only. Roku playback and long-term stability unverified."
+    },
+    {
+      "id": "LumpenTV.ar",
+      "nombre": "Lumpen TV",
+      "url": "https://livestream.lumpentv.com.ar/hls/lumpen.m3u8",
+      "grupo": "General",
+      "logo": "",
+      "estado": "verificado",
+      "pais": "ar",
+      "procedencia": "EXACT",
+      "evidencia": "Sitio del emisor (lumpentv.com.ar) incrusta este HLS exacto en su reproductor. Imagen con marca Lumpen y audio AAC inspeccionados; decodificacion externa correcta el 5 dic 2026.",
+      "fuentes": [
+        "https://www.lumpentv.com.ar"
+      ],
+      "roku_tested": false,
+      "prueba_externa": {
+        "metodo": "ffmpeg media decode",
+        "segundos": 8,
+        "user_agent": "Mozilla/5.0",
+        "resultado": "returncode=0; video and audio frames inspected"
+      },
+      "nota": "Decodificacion externa, no Roku ni Mexico."
     }
   ],
   "canales_ocultos": [],
