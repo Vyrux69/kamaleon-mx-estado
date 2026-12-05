@@ -1620,6 +1620,18 @@
       "alcance": "vista_mx",
       "motivo": "senal_pendiente",
       "fecha": "2026-12-04"
+    },
+    {
+      "id": "GoldenPremier.mx@SD",
+      "alcance": "vista_mx",
+      "motivo": "senal_pendiente",
+      "fecha": "2026-12-05"
+    },
+    {
+      "id": "GoldenPremier2.mx@SD",
+      "alcance": "vista_mx",
+      "motivo": "senal_pendiente",
+      "fecha": "2026-12-05"
     }
   ],
   "revision_1dic": {
