@@ -1638,6 +1638,12 @@
       "alcance": "vista_mx",
       "motivo": "senal_pendiente",
       "fecha": "2026-12-07"
+    },
+    {
+      "id": "Canal10Durango.mx@SD",
+      "alcance": "vista_mx",
+      "motivo": "senal_pendiente",
+      "fecha": "2026-12-09"
     }
   ],
   "revision_1dic": {
