@@ -64,6 +64,11 @@
       "id": "EcuadorTV.ec@SD",
       "url": "https://video-eu1.streamerr.co/hls/s64029a8fdf/live.m3u8",
       "estado": "verificado"
+    },
+    {
+      "id": "Canal12.sv@SD",
+      "url": "https://ddycmnicl95kp.cloudfront.net/live/rury2ckyqgw9/master.m3u8",
+      "estado": "verificado"
     }
   ],
   "canales_nuevos": [
