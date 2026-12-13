@@ -1252,6 +1252,69 @@
         "resultado": "returncode=0; video and audio frames inspected"
       },
       "nota": "External decode only. Roku playback and long-term stability unverified."
+    },
+    {
+      "id": "MundoSorprendenteTV.mx",
+      "nombre": "Mundo Sorprendente TV",
+      "url": "https://mdstrm.com/live-stream-playlist/6719b8b862e13bd63c85325f.m3u8",
+      "grupo": "Documentales",
+      "estado": "verificado",
+      "procedencia": "EXACT",
+      "evidencia": "El reproductor oficial de TV Azteca (envivo.tvazteca.com) publica este canal como 'Mundo Sorprendente TV' y su pagina /watch/live/6719b8b862e13bd63c85325f carga este HLS. Cuadro con el logo MUNDO y audio AAC verificados; decodificacion externa correcta el 13 dic 2026.",
+      "fuentes": [
+        "https://envivo.tvazteca.com/watch/live/6719b8b862e13bd63c85325f",
+        "https://envivo.tvazteca.com/epg"
+      ],
+      "roku_tested": false,
+      "prueba_externa": {
+        "metodo": "ffmpeg media decode",
+        "segundos": 8,
+        "user_agent": "Mozilla/5.0",
+        "resultado": "returncode=0; video y audio inspeccionados"
+      },
+      "nota": "Decodificacion externa, no Roku ni Mexico."
+    },
+    {
+      "id": "PuroAntojo.mx",
+      "nombre": "Puro Antojo",
+      "url": "https://mdstrm.com/live-stream-playlist/6759e2bae182783ceb3cebff.m3u8",
+      "grupo": "Documentales",
+      "estado": "verificado",
+      "procedencia": "EXACT",
+      "evidencia": "El reproductor oficial de TV Azteca publica este canal como 'Puro Antojo' y su pagina /watch/live/6759e2bae182783ceb3cebff carga este HLS. Cuadro de cocina con marca del canal y audio AAC verificados; decodificacion externa correcta el 13 dic 2026.",
+      "fuentes": [
+        "https://envivo.tvazteca.com/watch/live/6759e2bae182783ceb3cebff",
+        "https://envivo.tvazteca.com/epg"
+      ],
+      "roku_tested": false,
+      "prueba_externa": {
+        "metodo": "ffmpeg media decode",
+        "segundos": 8,
+        "user_agent": "Mozilla/5.0",
+        "resultado": "returncode=0; video y audio inspeccionados"
+      },
+      "nota": "Decodificacion externa, no Roku ni Mexico."
+    },
+    {
+      "id": "RegionalNewsMexico.mx",
+      "nombre": "RegionalNews México",
+      "url": "https://mdstrm.com/live-stream-playlist/686c4c6eb03d6c0e7b5e25a0.m3u8",
+      "grupo": "Noticias",
+      "estado": "verificado",
+      "procedencia": "EXACT",
+      "evidencia": "El reproductor oficial de TV Azteca publica este canal como 'RegionalNews México' y su pagina /watch/live/686c4c6eb03d6c0e7b5e25a0 carga este HLS. Cuadro con barra de noticias y audio AAC verificados; decodificacion externa correcta el 13 dic 2026.",
+      "fuentes": [
+        "https://envivo.tvazteca.com/watch/live/686c4c6eb03d6c0e7b5e25a0",
+        "https://envivo.tvazteca.com/epg"
+      ],
+      "roku_tested": false,
+      "prueba_externa": {
+        "metodo": "ffmpeg media decode",
+        "segundos": 8,
+        "user_agent": "Mozilla/5.0",
+        "resultado": "returncode=0; video y audio inspeccionados"
+      },
+      "nota": "Decodificacion externa, no Roku ni Mexico."
     }
   ],
   "canales_ocultos": [
