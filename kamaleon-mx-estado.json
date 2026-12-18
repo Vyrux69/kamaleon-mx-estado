@@ -1421,12 +1421,6 @@
       "fecha": "2026-11-24"
     },
     {
-      "id": "BAMOSTV.mx@SD",
-      "alcance": "vista_mx",
-      "motivo": "senal_pendiente",
-      "fecha": "2026-11-24"
-    },
-    {
       "id": "ElSonorense.mx@SD",
       "alcance": "vista_mx",
       "motivo": "senal_pendiente",
@@ -1631,12 +1625,6 @@
       "fecha": "2026-11-28"
     },
     {
-      "id": "TVPObregon.mx@SD",
-      "alcance": "vista_mx",
-      "motivo": "senal_pendiente",
-      "fecha": "2026-11-28"
-    },
-    {
       "id": "Canal5.mx@SD",
       "alcance": "vista_mx",
       "motivo": "senal_pendiente",
@@ -1703,16 +1691,28 @@
       "fecha": "2026-12-07"
     },
     {
-      "id": "XHZHZTDT.mx@SD",
-      "alcance": "vista_mx",
-      "motivo": "senal_pendiente",
-      "fecha": "2026-12-14"
-    },
-    {
       "id": "TVUAZ.mx",
       "alcance": "vista_mx",
       "motivo": "senal_pendiente",
       "fecha": "2026-12-16"
+    },
+    {
+      "id": "UDGTV.mx@SD",
+      "alcance": "vista_mx",
+      "motivo": "senal_pendiente",
+      "fecha": "2026-12-18"
+    },
+    {
+      "id": "AntenaTV.mx@SD",
+      "alcance": "vista_mx",
+      "motivo": "senal_pendiente",
+      "fecha": "2026-12-18"
+    },
+    {
+      "id": "TeleUV.mx@SD",
+      "alcance": "vista_mx",
+      "motivo": "senal_pendiente",
+      "fecha": "2026-12-18"
     }
   ],
   "revision_1dic": {
@@ -1724,6 +1724,24 @@
       "CaliforniaMediosTV.mx@SD",
       "Canal10Durango.mx@SD",
       "TeleUV.mx@SD"
+    ],
+    "alternativas_con_enlace_origen_ya_funcional": [
+      "ADN40.mx@SD",
+      "Canal10Durango.mx@SD",
+      "CanaldelCongreso451.mx@SD",
+      "EstrellaNews.us@SD",
+      "EstrellaTV.us@SD",
+      "UltraTVPuebla.mx@SD",
+      "UnisonTV.mx@SD"
+    ],
+    "en_pausa_fuente_oficial_igual": [
+      "B15Fresnillo.mx",
+      "B15Zacatecas.mx",
+      "NayaritComunica.mx"
+    ]
+  }
+}
+    "TeleUV.mx@SD"
     ],
     "alternativas_con_enlace_origen_ya_funcional": [
       "ADN40.mx@SD",
