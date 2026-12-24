@@ -31,7 +31,7 @@
       "r": "reproduce"
     },
     "AntenaTV.mx@SD": {
-      "e": "pendiente",
+      "e": "verificado",
       "r": "reproduce"
     },
     "AsiSucedeGuanajuato.mx@SD": {
@@ -511,8 +511,8 @@
       "r": "reproduce"
     },
     "TeleUV.mx@SD": {
-      "e": "pendiente",
-      "r": "reproduce"
+      "e": "sin_reproduccion",
+      "r": "no_reprodujo"
     },
     "TeleYucatan.mx@SD": {
       "e": "pendiente",
@@ -651,8 +651,8 @@
       "r": "no_reprodujo"
     },
     "UDGTV.mx@SD": {
-      "e": "verificado",
-      "r": "reproduce"
+      "e": "sin_reproduccion",
+      "r": "no_reprodujo"
     },
     "UltraTVPuebla.mx@SD": {
       "e": "verificado",
